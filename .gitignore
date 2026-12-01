@@ -1,0 +1,16 @@
+# Coursework datasets (not redistributed)
+*.csv
+
+# Local caches and trained fold checkpoints
+cache/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS & editor clutter
+.DS_Store
+.vscode/
+.idea/
+.claude/
